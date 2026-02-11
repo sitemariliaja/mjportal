@@ -1,0 +1,8 @@
+{
+  "name": "MARÍLIAJÁ - Portal de Notícias versão 1",
+  "description": "O portal de notícias definitivo de Marília e região, com coberturas sobre política, polícia, mundo e cidade.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
